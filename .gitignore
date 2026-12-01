@@ -1,0 +1,38 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# LaTeX build artifacts
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.toc
+manuscript/*.fls
+manuscript/*.fdb_latexmk
+manuscript/*.synctex.gz
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.pdf
+
+# Data & Model Weights (never commit medical records or large checkpoints)
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.mat
+*.h5
+*.hdf5
+*.csv
+data/
+models/
+.scratch/

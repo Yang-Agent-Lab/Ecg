@@ -1,0 +1,28 @@
+{
+  "scope": "pooled three main development validation cohorts; held source excluded",
+  "records": 1556,
+  "patient_groups": 1484,
+  "n_bootstrap": 10000,
+  "single_model_ap": {
+    "fixed_w_riem_ref": 0.8043327191829295,
+    "fixed_w_euc_exact": 0.801924778230886
+  },
+  "delta": 0.0024079409520434414,
+  "ci95": [
+    -0.004861353362616619,
+    0.009603726800396969
+  ],
+  "p_two_sided": 0.44615538446155384,
+  "seed_deltas": [
+    0.005007981816930518,
+    0.006724196789609338,
+    0.002573837922268285,
+    0.004684984485691546,
+    0.0072115179421707865,
+    -0.0023089184102473848
+  ],
+  "positive_seeds": 5,
+  "negative_seeds": 1,
+  "dual_engine": "not run",
+  "part2": "not run"
+}

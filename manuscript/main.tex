@@ -1,0 +1,89 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- 页面与版式 ---
+\usepackage[top=2.5cm, bottom=2.5cm, left=2.6cm, right=2.6cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.42}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{2em}
+
+% --- 中英文与数学字体 (XeTeX / Tectonic) ---
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont[
+  BoldFont={Songti SC Bold},
+  ItalicFont={Kaiti SC}
+]{Songti SC}
+\setCJKsansfont{PingFang SC}
+\setCJKmonofont{PingFang SC}
+\xeCJKsetup{CJKecglue=\hspace{0.18em plus 0.08em minus 0.05em}}
+
+% --- 数学、表格、图表与交叉引用 ---
+\usepackage{amsmath,amssymb,bm}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+% --- 标题与表注风格 ---
+\titleformat{\section}{\Large\bfseries\sffamily}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\large\bfseries\sffamily}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\sffamily}{\thesubsubsection}{0.6em}{}
+
+\captionsetup[table]{
+  font={small},
+  labelfont={bf,sf},
+  justification=raggedright,
+  singlelinecheck=false,
+  skip=6pt
+}
+\captionsetup[figure]{
+  font={small},
+  labelfont={bf,sf},
+  justification=raggedright,
+  singlelinecheck=false,
+  skip=6pt
+}
+
+% --- 页眉页脚 ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray} 基于自参照黎曼几何与解耦双分支网络的跨中心心电图分类}
+\fancyhead[R]{\small\color{gray} 第 3 章\quad 研究方法}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% --- 编号与中文标签 ---
+\numberwithin{equation}{section}
+\numberwithin{table}{section}
+\numberwithin{figure}{section}
+\renewcommand{\contentsname}{目录}
+\renewcommand{\tablename}{表}
+\renewcommand{\figurename}{图}
+\renewcommand{\refname}{参考文献}
+
+\title{\bfseries\sffamily 基于记录内自参照黎曼几何与解耦双分支网络的跨中心心电图分类研究}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\vspace{-2em}
+
+\tableofcontents
+\clearpage
+
+% --- 预留前两章编号，使研究方法章编号为第 3 章 ---
+\setcounter{section}{2}
+\input{sections/ch3_methods}
+
+\end{document}

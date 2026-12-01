@@ -1,0 +1,544 @@
+{
+  "calibration_checks": [
+    {
+      "model": "bigru",
+      "seed": 101,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 101,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 101,
+      "held": "CPSC",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 102,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 102,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 102,
+      "held": "CPSC",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 103,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 103,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 103,
+      "held": "CPSC",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 104,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 104,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 104,
+      "held": "CPSC",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 105,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 105,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 105,
+      "held": "CPSC",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 106,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 106,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "bigru",
+      "seed": 106,
+      "held": "CPSC",
+      "max_abs_logit_error": 0.0
+    },
+    {
+      "model": "founder",
+      "seed": 101,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 1.430511474609375e-06
+    },
+    {
+      "model": "founder",
+      "seed": 101,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 9.5367431640625e-07
+    },
+    {
+      "model": "founder",
+      "seed": 101,
+      "held": "CPSC",
+      "max_abs_logit_error": 1.9073486328125e-06
+    },
+    {
+      "model": "founder",
+      "seed": 102,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 1.9073486328125e-06
+    },
+    {
+      "model": "founder",
+      "seed": 102,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 4.76837158203125e-07
+    },
+    {
+      "model": "founder",
+      "seed": 102,
+      "held": "CPSC",
+      "max_abs_logit_error": 1.430511474609375e-06
+    },
+    {
+      "model": "founder",
+      "seed": 103,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 1.430511474609375e-06
+    },
+    {
+      "model": "founder",
+      "seed": 103,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 4.76837158203125e-07
+    },
+    {
+      "model": "founder",
+      "seed": 103,
+      "held": "CPSC",
+      "max_abs_logit_error": 1.9073486328125e-06
+    },
+    {
+      "model": "founder",
+      "seed": 104,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 9.5367431640625e-07
+    },
+    {
+      "model": "founder",
+      "seed": 104,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 9.5367431640625e-07
+    },
+    {
+      "model": "founder",
+      "seed": 104,
+      "held": "CPSC",
+      "max_abs_logit_error": 1.9073486328125e-06
+    },
+    {
+      "model": "founder",
+      "seed": 105,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 9.5367431640625e-07
+    },
+    {
+      "model": "founder",
+      "seed": 105,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 9.5367431640625e-07
+    },
+    {
+      "model": "founder",
+      "seed": 105,
+      "held": "CPSC",
+      "max_abs_logit_error": 1.9073486328125e-06
+    },
+    {
+      "model": "founder",
+      "seed": 106,
+      "held": "PTB-XL",
+      "max_abs_logit_error": 1.9073486328125e-06
+    },
+    {
+      "model": "founder",
+      "seed": 106,
+      "held": "Chapman-Ningbo",
+      "max_abs_logit_error": 9.5367431640625e-07
+    },
+    {
+      "model": "founder",
+      "seed": 106,
+      "held": "CPSC",
+      "max_abs_logit_error": 2.86102294921875e-06
+    }
+  ],
+  "cohorts": {
+    "pooled_3main": {
+      "BiGRU-MT4": [
+        {
+          "ap": [
+            0.770469999050576,
+            0.03746035499731188,
+            0.8103274616484967,
+            0.7021703017988717
+          ],
+          "macro_ap": 0.5801070293738141
+        },
+        {
+          "ap": [
+            0.7801453196168,
+            0.039108099298924365,
+            0.760120530978424,
+            0.6784726760822346
+          ],
+          "macro_ap": 0.5644616564940957
+        },
+        {
+          "ap": [
+            0.6961480155077463,
+            0.03624468030440409,
+            0.6614563028570785,
+            0.602466165765164
+          ],
+          "macro_ap": 0.4990787911085982
+        },
+        {
+          "ap": [
+            0.5323500429621164,
+            0.04446847482586433,
+            0.4666665533369967,
+            0.5132018868954097
+          ],
+          "macro_ap": 0.38917173950509676
+        },
+        {
+          "ap": [
+            0.4392716413597313,
+            0.040955684974264564,
+            0.40639377655492115,
+            0.38963000077392107
+          ],
+          "macro_ap": 0.31906277591570953
+        }
+      ],
+      "ECGFounder": [
+        {
+          "ap": [
+            0.7519745820013529,
+            0.4315074530674515,
+            0.9616637826944339,
+            0.7110839099663725
+          ],
+          "macro_ap": 0.7140574319324027
+        },
+        {
+          "ap": [
+            0.736982168766912,
+            0.39056440236279,
+            0.9592340449447132,
+            0.7095544543265772
+          ],
+          "macro_ap": 0.699083767600248
+        },
+        {
+          "ap": [
+            0.7452113831295692,
+            0.3562053095658323,
+            0.9520452009644208,
+            0.7048176454850094
+          ],
+          "macro_ap": 0.6895698847862078
+        },
+        {
+          "ap": [
+            0.7138462713394899,
+            0.3989509885558678,
+            0.920296972891598,
+            0.6743268175982818
+          ],
+          "macro_ap": 0.6768552625963093
+        },
+        {
+          "ap": [
+            0.7213398699450795,
+            0.41558492371049693,
+            0.9300481673946216,
+            0.6083221738996144
+          ],
+          "macro_ap": 0.6688237837374531
+        }
+      ],
+      "LR": [
+        {
+          "ap": [
+            0.5102291005692757
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.49130486248129174
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.39526031048783383
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.24972629185120215
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.2066981258106953
+          ],
+          "macro_ap": null
+        }
+      ],
+      "HGB": [
+        {
+          "ap": [
+            0.5740168360221054
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.5199281163744769
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.36231648053877286
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.346510028024613
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.26386244073020565
+          ],
+          "macro_ap": null
+        }
+      ]
+    },
+    "all_four": {
+      "BiGRU-MT4": [
+        {
+          "ap": [
+            0.6957936528034522,
+            0.04385635965616447,
+            0.7815099791717972,
+            0.7096966757832134
+          ],
+          "macro_ap": 0.5577141668536568
+        },
+        {
+          "ap": [
+            0.6857901226822779,
+            0.043024909663273506,
+            0.7394379971254925,
+            0.6913033934532614
+          ],
+          "macro_ap": 0.5398891057310764
+        },
+        {
+          "ap": [
+            0.6273922459678571,
+            0.039186031013484085,
+            0.6442792355431407,
+            0.6147439390721496
+          ],
+          "macro_ap": 0.4814003628991579
+        },
+        {
+          "ap": [
+            0.5024942484062644,
+            0.04402186177976979,
+            0.4373318288094477,
+            0.5051177770638771
+          ],
+          "macro_ap": 0.37224142901483975
+        },
+        {
+          "ap": [
+            0.4007212382543724,
+            0.04579759421492876,
+            0.3997588395265845,
+            0.37842294994303166
+          ],
+          "macro_ap": 0.3061751554847293
+        }
+      ],
+      "ECGFounder": [
+        {
+          "ap": [
+            0.7093152946793482,
+            0.3751065782738405,
+            0.9611778486069537,
+            0.7042843567025658
+          ],
+          "macro_ap": 0.687471019565677
+        },
+        {
+          "ap": [
+            0.6864826842115336,
+            0.35284986284831643,
+            0.9527501932151565,
+            0.7033570177833643
+          ],
+          "macro_ap": 0.6738599395145928
+        },
+        {
+          "ap": [
+            0.6903627198133666,
+            0.3288170586719552,
+            0.9460974578571848,
+            0.7035014167327418
+          ],
+          "macro_ap": 0.6671946632688122
+        },
+        {
+          "ap": [
+            0.6535512442049798,
+            0.3682076936317815,
+            0.9183204618121117,
+            0.6690501887735247
+          ],
+          "macro_ap": 0.6522823971055994
+        },
+        {
+          "ap": [
+            0.661767171749564,
+            0.3661297579795138,
+            0.9192479456764675,
+            0.6119341232695286
+          ],
+          "macro_ap": 0.6397697496687684
+        }
+      ],
+      "LR": [
+        {
+          "ap": [
+            0.5036900510370828
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.4755517795155181
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.3752755488672704
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.22882768091211958
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.2029338480110506
+          ],
+          "macro_ap": null
+        }
+      ],
+      "HGB": [
+        {
+          "ap": [
+            0.5552002542875709
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.4881080798953367
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.3509899200719879
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.35177501025598024
+          ],
+          "macro_ap": null
+        },
+        {
+          "ap": [
+            0.2670227880201583
+          ],
+          "macro_ap": null
+        }
+      ]
+    }
+  },
+  "rr_features": "first six existing rr_rhythm_12d features; redetected on each perturbed wave; zeros when fewer than three valid peaks",
+  "classic_macro_ap": null
+}

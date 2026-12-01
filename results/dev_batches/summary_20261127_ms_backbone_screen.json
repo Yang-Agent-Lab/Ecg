@@ -1,0 +1,578 @@
+{
+  "seed": 101,
+  "scope": "frozen development T/V only; E and Georgia not read",
+  "calibration": "per disease temperature fitted on non-target V with available labels; F1 and Sp95 thresholds from non-target V",
+  "eqtp": "number of PVC positives among top K predictions, K is orig arm alarms at non-target V Sp95 threshold, per cohort; ties broken by frozen row ID",
+  "stage2": "Batch C crossband_intra_only, 25 features, T-only standardization and same residual Stage 2 trainer; exploratory",
+  "historical_orig_replay": {
+    "PTB-XL": {
+      "max_abs_logit_difference": 4.285340666770935,
+      "max_abs_embedding_difference": 1.799778699874878
+    },
+    "Chapman-Ningbo": {
+      "max_abs_logit_difference": 5.399291515350342,
+      "max_abs_embedding_difference": 1.7530646324157715
+    },
+    "CPSC": {
+      "max_abs_logit_difference": 7.3125540018081665,
+      "max_abs_embedding_difference": 1.6892879009246826
+    }
+  },
+  "cohorts": {
+    "ptb_xl": {
+      "n": 587,
+      "groups": 521,
+      "label_counts": {
+        "PVC": 587,
+        "PAC": 587,
+        "AF": 587,
+        "RBBB": 587
+      },
+      "eqtp_alarm_budget": 49,
+      "arms": {
+        "orig_bigru_mt4": {
+          "AP": {
+            "PVC": 0.8165808794237557,
+            "PAC": 0.01115885229458561,
+            "AF": 0.7091185970977367,
+            "RBBB": 0.8552958070406582
+          },
+          "macro_AP": 0.598038533964184,
+          "PVC_AUROC": 0.9846664962944032,
+          "PVC_Brier": 0.017129645627905875,
+          "PVC_F1": 0.7741935483870968,
+          "PVC_rec_at_Sp95": 0.9642857142857143,
+          "PVC_EqTP": 27,
+          "stage2_crossband_intra_only_PVC_AP": 0.8231076655953155,
+          "stage2_delta_AP": 0.006526786171559773
+        },
+        "matched_single_scale_bigru_mt4": {
+          "AP": {
+            "PVC": 0.8353521442394982,
+            "PAC": 0.010624497925712514,
+            "AF": 0.7360914619365772,
+            "RBBB": 0.8201858069871755
+          },
+          "macro_AP": 0.6005634777722408,
+          "PVC_AUROC": 0.9803220035778175,
+          "PVC_Brier": 0.017249746321705253,
+          "PVC_F1": 0.7619047619047619,
+          "PVC_rec_at_Sp95": 0.9285714285714286,
+          "PVC_EqTP": 27,
+          "stage2_crossband_intra_only_PVC_AP": 0.8591287121330501,
+          "stage2_delta_AP": 0.02377656789355187
+        },
+        "ms_highres_context_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7873586906315493,
+            "PAC": 0.08644058818543944,
+            "AF": 0.7816683265526155,
+            "RBBB": 0.727391274000933
+          },
+          "macro_AP": 0.5957147198426342,
+          "PVC_AUROC": 0.9879887554306159,
+          "PVC_Brier": 0.01697627037307961,
+          "PVC_F1": 0.7666666666666667,
+          "PVC_rec_at_Sp95": 0.9642857142857143,
+          "PVC_EqTP": 27,
+          "stage2_crossband_intra_only_PVC_AP": 0.7744253024765746,
+          "stage2_delta_AP": -0.01293338815497469
+        }
+      },
+      "ms_minus": {
+        "orig_bigru_mt4": {
+          "macro_AP": -0.0023238141215498054,
+          "PVC_AUROC": 0.0033222591362127574,
+          "PVC_Brier": -0.000153375254826265,
+          "PVC_F1": -0.007526881720430034,
+          "PVC_rec_at_Sp95": 0.0,
+          "PVC_EqTP": 0,
+          "AP": {
+            "PVC": -0.029222188792206394,
+            "PAC": 0.07528173589085382,
+            "AF": 0.07254972945487881,
+            "RBBB": -0.12790453303972527
+          }
+        },
+        "matched_single_scale_bigru_mt4": {
+          "macro_AP": -0.004848757929606595,
+          "PVC_AUROC": 0.007666751852798415,
+          "PVC_Brier": -0.00027347594862564203,
+          "PVC_F1": 0.004761904761904856,
+          "PVC_rec_at_Sp95": 0.0357142857142857,
+          "PVC_EqTP": 0,
+          "AP": {
+            "PVC": -0.04799345360794893,
+            "PAC": 0.07581609025972692,
+            "AF": 0.04557686461603838,
+            "RBBB": -0.09279453298624252
+          }
+        }
+      }
+    },
+    "chapman_ningbo": {
+      "n": 579,
+      "groups": 579,
+      "label_counts": {
+        "PVC": 579,
+        "PAC": 579,
+        "AF": 579,
+        "RBBB": 579
+      },
+      "eqtp_alarm_budget": 44,
+      "arms": {
+        "orig_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7820651692982217,
+            "PAC": 0.06108463112997364,
+            "AF": 0.7967011609567484,
+            "RBBB": 0.9197490856282274
+          },
+          "macro_AP": 0.6399000117532928,
+          "PVC_AUROC": 0.9568304227191122,
+          "PVC_Brier": 0.015420251686732958,
+          "PVC_F1": 0.6666666666666666,
+          "PVC_rec_at_Sp95": 0.8181818181818182,
+          "PVC_EqTP": 18,
+          "stage2_crossband_intra_only_PVC_AP": 0.7935151876028538,
+          "stage2_delta_AP": 0.011450018304632104
+        },
+        "matched_single_scale_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7810777380228223,
+            "PAC": 0.058385356958150794,
+            "AF": 0.8317010439108271,
+            "RBBB": 0.9250757575757577
+          },
+          "macro_AP": 0.6490599741168895,
+          "PVC_AUROC": 0.9558511506446875,
+          "PVC_Brier": 0.015187351002484155,
+          "PVC_F1": 0.6666666666666666,
+          "PVC_rec_at_Sp95": 0.8181818181818182,
+          "PVC_EqTP": 18,
+          "stage2_crossband_intra_only_PVC_AP": 0.7753762674610368,
+          "stage2_delta_AP": -0.005701470561785493
+        },
+        "ms_highres_context_bigru_mt4": {
+          "AP": {
+            "PVC": 0.8352529873089793,
+            "PAC": 0.15569032254015305,
+            "AF": 0.8372066395221144,
+            "RBBB": 0.8835294715140292
+          },
+          "macro_AP": 0.677919855221319,
+          "PVC_AUROC": 0.9810674065611229,
+          "PVC_Brier": 0.01538952546286001,
+          "PVC_F1": 0.7555555555555555,
+          "PVC_rec_at_Sp95": 0.8636363636363636,
+          "PVC_EqTP": 19,
+          "stage2_crossband_intra_only_PVC_AP": 0.8450319829337949,
+          "stage2_delta_AP": 0.009778995624815545
+        }
+      },
+      "ms_minus": {
+        "orig_bigru_mt4": {
+          "macro_AP": 0.038019843468026226,
+          "PVC_AUROC": 0.024236983842010673,
+          "PVC_Brier": -3.0726223872947975e-05,
+          "PVC_F1": 0.0888888888888889,
+          "PVC_rec_at_Sp95": 0.045454545454545414,
+          "PVC_EqTP": 1,
+          "AP": {
+            "PVC": 0.05318781801075767,
+            "PAC": 0.09460569141017941,
+            "AF": 0.040505478565366015,
+            "RBBB": -0.03621961411419827
+          }
+        },
+        "matched_single_scale_bigru_mt4": {
+          "macro_AP": 0.028859881104429497,
+          "PVC_AUROC": 0.025216255916435393,
+          "PVC_Brier": 0.0002021744603758549,
+          "PVC_F1": 0.0888888888888889,
+          "PVC_rec_at_Sp95": 0.045454545454545414,
+          "PVC_EqTP": 1,
+          "AP": {
+            "PVC": 0.05417524928615702,
+            "PAC": 0.09730496558200226,
+            "AF": 0.005505595611287273,
+            "RBBB": -0.0415462860617285
+          }
+        }
+      }
+    },
+    "cpsc_public": {
+      "n": 390,
+      "groups": 384,
+      "label_counts": {
+        "PVC": 390,
+        "PAC": 390,
+        "AF": 390,
+        "RBBB": 390
+      },
+      "eqtp_alarm_budget": 60,
+      "arms": {
+        "orig_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7639978414539526,
+            "PAC": 0.09549719245419266,
+            "AF": 0.8034718915638026,
+            "RBBB": 0.8672381869839294
+          },
+          "macro_AP": 0.6325512781139693,
+          "PVC_AUROC": 0.8852857142857142,
+          "PVC_Brier": 0.048187354508287684,
+          "PVC_F1": 0.684931506849315,
+          "PVC_rec_at_Sp95": 0.775,
+          "PVC_EqTP": 31,
+          "stage2_crossband_intra_only_PVC_AP": 0.7778923693811095,
+          "stage2_delta_AP": 0.013894527927156952
+        },
+        "matched_single_scale_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7417185845385252,
+            "PAC": 0.07649244466862781,
+            "AF": 0.7415284189628222,
+            "RBBB": 0.8618983178662657
+          },
+          "macro_AP": 0.6054094415090603,
+          "PVC_AUROC": 0.8926428571428571,
+          "PVC_Brier": 0.04719648690048549,
+          "PVC_F1": 0.6933333333333334,
+          "PVC_rec_at_Sp95": 0.775,
+          "PVC_EqTP": 31,
+          "stage2_crossband_intra_only_PVC_AP": 0.7743201340939428,
+          "stage2_delta_AP": 0.03260154955541761
+        },
+        "ms_highres_context_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7375695901572531,
+            "PAC": 0.10027947831735781,
+            "AF": 0.8199906023370559,
+            "RBBB": 0.8187413965722043
+          },
+          "macro_AP": 0.6191452668459678,
+          "PVC_AUROC": 0.8910714285714285,
+          "PVC_Brier": 0.04911709366544094,
+          "PVC_F1": 0.6666666666666666,
+          "PVC_rec_at_Sp95": 0.8,
+          "PVC_EqTP": 32,
+          "stage2_crossband_intra_only_PVC_AP": 0.7537282785256458,
+          "stage2_delta_AP": 0.016158688368392737
+        }
+      },
+      "ms_minus": {
+        "orig_bigru_mt4": {
+          "macro_AP": -0.01340601126800145,
+          "PVC_AUROC": 0.005785714285714283,
+          "PVC_Brier": 0.0009297391571532546,
+          "PVC_F1": -0.0182648401826484,
+          "PVC_rec_at_Sp95": 0.025000000000000022,
+          "PVC_EqTP": 1,
+          "AP": {
+            "PVC": -0.026428251296699456,
+            "PAC": 0.004782285863165148,
+            "AF": 0.016518710773253287,
+            "RBBB": -0.048496790411725055
+          }
+        },
+        "matched_single_scale_bigru_mt4": {
+          "macro_AP": 0.013735825336907537,
+          "PVC_AUROC": -0.001571428571428557,
+          "PVC_Brier": 0.0019206067649554515,
+          "PVC_F1": -0.026666666666666727,
+          "PVC_rec_at_Sp95": 0.025000000000000022,
+          "PVC_EqTP": 1,
+          "AP": {
+            "PVC": -0.004148994381272142,
+            "PAC": 0.02378703364873,
+            "AF": 0.07846218337423372,
+            "RBBB": -0.043156921294061346
+          }
+        }
+      }
+    },
+    "cpsc_supplemental": {
+      "n": 208,
+      "groups": 207,
+      "label_counts": {
+        "PVC": 208,
+        "PAC": 208,
+        "AF": 208,
+        "RBBB": 208
+      },
+      "eqtp_alarm_budget": 16,
+      "arms": {
+        "orig_bigru_mt4": {
+          "AP": {
+            "PVC": 0.26812452643235996,
+            "PAC": 0.2966759643926663,
+            "AF": 0.7537338782680397,
+            "RBBB": 0.9379251700680271
+          },
+          "macro_AP": 0.5641148847902733,
+          "PVC_AUROC": 0.8975,
+          "PVC_Brier": 0.039538693312403034,
+          "PVC_F1": 0.4,
+          "PVC_rec_at_Sp95": 0.5,
+          "PVC_EqTP": 4,
+          "stage2_crossband_intra_only_PVC_AP": 0.343550675831261,
+          "stage2_delta_AP": 0.07542614939890102
+        },
+        "matched_single_scale_bigru_mt4": {
+          "AP": {
+            "PVC": 0.287109489443712,
+            "PAC": 0.20537401779341952,
+            "AF": 0.7710653258972586,
+            "RBBB": 0.947845804988662
+          },
+          "macro_AP": 0.552848659530763,
+          "PVC_AUROC": 0.8825000000000001,
+          "PVC_Brier": 0.03769975457278753,
+          "PVC_F1": 0.4,
+          "PVC_rec_at_Sp95": 0.5,
+          "PVC_EqTP": 4,
+          "stage2_crossband_intra_only_PVC_AP": 0.35723755411255415,
+          "stage2_delta_AP": 0.07012806466884214
+        },
+        "ms_highres_context_bigru_mt4": {
+          "AP": {
+            "PVC": 0.26570723684210523,
+            "PAC": 0.1896760342323119,
+            "AF": 0.8849989296417866,
+            "RBBB": 0.9617346938775508
+          },
+          "macro_AP": 0.5755292236484386,
+          "PVC_AUROC": 0.899375,
+          "PVC_Brier": 0.04106804698734183,
+          "PVC_F1": 0.4,
+          "PVC_rec_at_Sp95": 0.625,
+          "PVC_EqTP": 4,
+          "stage2_crossband_intra_only_PVC_AP": 0.3039539565826331,
+          "stage2_delta_AP": 0.038246719740527846
+        }
+      },
+      "ms_minus": {
+        "orig_bigru_mt4": {
+          "macro_AP": 0.01141433885816534,
+          "PVC_AUROC": 0.001875000000000071,
+          "PVC_Brier": 0.0015293536749387965,
+          "PVC_F1": 0.0,
+          "PVC_rec_at_Sp95": 0.125,
+          "PVC_EqTP": 0,
+          "AP": {
+            "PVC": -0.002417289590254723,
+            "PAC": -0.10699993016035439,
+            "AF": 0.1312650513737469,
+            "RBBB": 0.023809523809523725
+          }
+        },
+        "matched_single_scale_bigru_mt4": {
+          "macro_AP": 0.022680564117675606,
+          "PVC_AUROC": 0.016874999999999973,
+          "PVC_Brier": 0.0033682924145543025,
+          "PVC_F1": 0.0,
+          "PVC_rec_at_Sp95": 0.125,
+          "PVC_EqTP": 0,
+          "AP": {
+            "PVC": -0.021402252601606775,
+            "PAC": -0.015697983561107604,
+            "AF": 0.11393360374452799,
+            "RBBB": 0.01388888888888884
+          }
+        }
+      }
+    },
+    "pooled_3main": {
+      "n": 1556,
+      "groups": 1484,
+      "label_counts": {
+        "PVC": 1556,
+        "PAC": 1556,
+        "AF": 1556,
+        "RBBB": 1556
+      },
+      "eqtp_alarm_budget": 153,
+      "arms": {
+        "orig_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7446609807391787,
+            "PAC": 0.044352856608837005,
+            "AF": 0.7862503036442037,
+            "RBBB": 0.7364190747999336
+          },
+          "macro_AP": 0.5779208039480382,
+          "PVC_AUROC": 0.9209943913900258,
+          "PVC_Brier": 0.024277953707218077,
+          "PVC_F1": 0.7126436781609196,
+          "PVC_rec_at_Sp95": 0.8444444444444444,
+          "PVC_EqTP": 75,
+          "stage2_crossband_intra_only_PVC_AP": 0.7826096623534025,
+          "stage2_delta_AP": 0.03794868161422371
+        },
+        "matched_single_scale_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7449420159597351,
+            "PAC": 0.03640073783266802,
+            "AF": 0.7872645030356539,
+            "RBBB": 0.6669670294352623
+          },
+          "macro_AP": 0.5588935715658299,
+          "PVC_AUROC": 0.9212748218887372,
+          "PVC_Brier": 0.023988243709812757,
+          "PVC_F1": 0.711864406779661,
+          "PVC_rec_at_Sp95": 0.8333333333333334,
+          "PVC_EqTP": 75,
+          "stage2_crossband_intra_only_PVC_AP": 0.7892811866496638,
+          "stage2_delta_AP": 0.044339170689928764
+        },
+        "ms_highres_context_bigru_mt4": {
+          "AP": {
+            "PVC": 0.7441279880584953,
+            "PAC": 0.06707019667318312,
+            "AF": 0.8125263546875633,
+            "RBBB": 0.6450208074093872
+          },
+          "macro_AP": 0.5671863367071572,
+          "PVC_AUROC": 0.9186145217523116,
+          "PVC_Brier": 0.024441691826166866,
+          "PVC_F1": 0.7241379310344828,
+          "PVC_rec_at_Sp95": 0.8666666666666667,
+          "PVC_EqTP": 77,
+          "stage2_crossband_intra_only_PVC_AP": 0.7551828693178309,
+          "stage2_delta_AP": 0.011054881259335514
+        }
+      },
+      "ms_minus": {
+        "orig_bigru_mt4": {
+          "macro_AP": -0.010734467240881007,
+          "PVC_AUROC": -0.0023798696377141937,
+          "PVC_Brier": 0.0001637381189487884,
+          "PVC_F1": 0.011494252873563204,
+          "PVC_rec_at_Sp95": 0.022222222222222254,
+          "PVC_EqTP": 2,
+          "AP": {
+            "PVC": -0.0005329926806834084,
+            "PAC": 0.022717340064346114,
+            "AF": 0.026276051043359616,
+            "RBBB": -0.09139826739054646
+          }
+        },
+        "matched_single_scale_bigru_mt4": {
+          "macro_AP": 0.008292765141327374,
+          "PVC_AUROC": -0.0026603001364255974,
+          "PVC_Brier": 0.00045344811635410903,
+          "PVC_F1": 0.012273524254821755,
+          "PVC_rec_at_Sp95": 0.033333333333333326,
+          "PVC_EqTP": 2,
+          "AP": {
+            "PVC": -0.0008140279012397444,
+            "PAC": 0.0306694588405151,
+            "AF": 0.025261851651909417,
+            "RBBB": -0.02194622202587515
+          }
+        }
+      }
+    }
+  },
+  "folds": {
+    "PTB-XL": {
+      "orig_bigru_mt4": {
+        "f1_threshold": 0.2854428083310213,
+        "sp95_threshold": 0.10369166917746596,
+        "temperature": [
+          1.1329575120463131,
+          1.0236723140890354,
+          0.9313155426411541,
+          1.2523400612932756
+        ]
+      },
+      "matched_single_scale_bigru_mt4": {
+        "f1_threshold": 0.17312478332447717,
+        "sp95_threshold": 0.08383052738796662,
+        "temperature": [
+          1.1425998743857944,
+          0.9739388281597648,
+          0.9940053945277407,
+          1.18776148417786
+        ]
+      },
+      "ms_highres_context_bigru_mt4": {
+        "f1_threshold": 0.314080493287579,
+        "sp95_threshold": 0.08914251747633174,
+        "temperature": [
+          1.0397691406124694,
+          0.986216890573009,
+          1.1249089729029058,
+          1.1976025269029649
+        ]
+      }
+    },
+    "Chapman-Ningbo": {
+      "orig_bigru_mt4": {
+        "f1_threshold": 0.46578847581614097,
+        "sp95_threshold": 0.10128903108306246,
+        "temperature": [
+          1.02569601525254,
+          1.0902021369767454,
+          0.8140429805955308,
+          1.4008335191467087
+        ]
+      },
+      "matched_single_scale_bigru_mt4": {
+        "f1_threshold": 0.39640974700666776,
+        "sp95_threshold": 0.10008400577976494,
+        "temperature": [
+          1.1257450531658695,
+          0.940482525990143,
+          0.9998790561987502,
+          1.168404756813796
+        ]
+      },
+      "ms_highres_context_bigru_mt4": {
+        "f1_threshold": 0.2134218127619936,
+        "sp95_threshold": 0.08141085049527995,
+        "temperature": [
+          1.033902043559416,
+          0.9301792844085564,
+          1.0779039904404686,
+          1.1748825893512753
+        ]
+      }
+    },
+    "CPSC": {
+      "orig_bigru_mt4": {
+        "f1_threshold": 0.6962664157086215,
+        "sp95_threshold": 0.054372899202918185,
+        "temperature": [
+          1.3846812553801817,
+          1.0085915836309138,
+          1.3577045653846185,
+          1.0493645373137783
+        ]
+      },
+      "matched_single_scale_bigru_mt4": {
+        "f1_threshold": 0.5599820896084161,
+        "sp95_threshold": 0.05122653195439735,
+        "temperature": [
+          1.0621283031260067,
+          1.0658718431903809,
+          1.0464375424797063,
+          0.8917836078015151
+        ]
+      },
+      "ms_highres_context_bigru_mt4": {
+        "f1_threshold": 0.5264927232649095,
+        "sp95_threshold": 0.032582471355329885,
+        "temperature": [
+          1.1548230181360581,
+          0.982800567433359,
+          1.0844176192534063,
+          1.028372102368228
+        ]
+      }
+    }
+  },
+  "interpretation_status": "invalid for preregistered screening: original control did not reproduce historical run",
+  "implementation_issue": "The model factory initializes other models before the original model, advancing the seeded random generator and changing original initialization relative to the historical trainer; other causes have not been excluded."
+}

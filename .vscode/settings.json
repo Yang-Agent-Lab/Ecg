@@ -1,0 +1,70 @@
+{
+  "latex-workshop.latex.tools": [
+    {
+      "name": "tectonic",
+      "command": "tectonic",
+      "args": [
+        "-X",
+        "compile",
+        "%DOCFILE%",
+        "--synctex",
+        "--keep-logs"
+      ]
+    },
+    {
+      "name": "xelatex",
+      "command": "xelatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "Tectonic (Auto BibTeX + PDF)",
+      "tools": [
+        "tectonic"
+      ]
+    },
+    {
+      "name": "XeLaTeX",
+      "tools": [
+        "xelatex"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.synctex.afterBuild.enabled": true,
+  "cSpell.enabledLanguageIds": [
+    "latex",
+    "tex",
+    "bibtex",
+    "markdown"
+  ],
+  "cSpell.words": [
+    "AIRM",
+    "AP",
+    "AUPRC",
+    "AUROC",
+    "BiGRU",
+    "Bontinck",
+    "CPSC",
+    "ECGFounder",
+    "ESWA",
+    "INCART",
+    "PAC",
+    "PTB",
+    "PVC",
+    "QRS",
+    "RBBB",
+    "Riemannian",
+    "SPD",
+    "TRIPOD",
+    "XGBoost"
+  ]
+}

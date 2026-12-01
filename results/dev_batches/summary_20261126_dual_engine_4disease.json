@@ -1,0 +1,1807 @@
+{
+  "status": "blocked_before_formal_fit",
+  "registration_sha256": "e4b81c19646c8500315025a9b821a6a8d8bf39aa8176117f7a50e82f460391f6",
+  "diseases": [
+    "PVC",
+    "PAC",
+    "AF",
+    "RBBB"
+  ],
+  "scope": {
+    "dev_records": 7112,
+    "dev_v_records": 1764,
+    "pooled_records": 1556,
+    "pooled_groups": 1484
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106
+  ],
+  "folds": {
+    "PTB-XL": {
+      "non_target_v": 1177,
+      "target_v": 587
+    },
+    "Chapman-Ningbo": {
+      "non_target_v": 1185,
+      "target_v": 579
+    },
+    "CPSC": {
+      "non_target_v": 1166,
+      "target_v": 598
+    }
+  },
+  "cache_rows": "100% of stored absolute rows and val/target index arrays matched the canonical frozen development order. BiGRU full representation stores only positional indices, so the training row order is inferred from the producer.",
+  "dev_label_sha256_at_audit": "2493af606525d692da1760e177b0ed131060724e5609eb6ad7821aa95c5b2798",
+  "per_row_historical_labels_and_sources": "unverifiable: required clean cache files and producer receipts do not store per-row labels/source metadata or a versioned digest binding those fields to their prediction arrays",
+  "fm_exact_logits_to_probabilities_error": 0.0,
+  "fm_refit_non_target_v_temperature_max_abs_error": 0.0,
+  "producer_script_checks": {
+    "multitask_confounder_highpass_stage1_6seed_20261124.py": {
+      "recorded": "a0edbda049c7bbb7b1ed7fb6faea5e0a8ee9cec1ec2c8511da5097313e4e34c0",
+      "current": "a0edbda049c7bbb7b1ed7fb6faea5e0a8ee9cec1ec2c8511da5097313e4e34c0",
+      "match": true
+    },
+    "mt4_stage2_riemann_concat_and_mlp_6seed_20261124.py": {
+      "recorded": "06a68717d1fb3d2f2c6f407b174b8ec2bd60a6f59c331e7ae2aae9b9a3ae7ee5",
+      "current": "06a68717d1fb3d2f2c6f407b174b8ec2bd60a6f59c331e7ae2aae9b9a3ae7ee5",
+      "match": true
+    }
+  },
+  "all_required_cache_artifacts": {
+    ".scratch/20261125-riem-tta-3axis-4disease-6seed/axis1_3_cache.npz": {
+      "sha256": "e65ed957caccb4d04c9086234736810481fd2461a64c5b29c26e6d49e2e0b1c6",
+      "members": [
+        "clean_euc40.npy",
+        "clean_riem40.npy",
+        "clean_rr12.npy",
+        "gain_euc40.npy",
+        "gain_riem40.npy",
+        "gain_rr12.npy",
+        "global_mix_euc40.npy",
+        "global_mix_riem40.npy",
+        "global_mix_rr12.npy",
+        "local_mix_euc40.npy",
+        "local_mix_riem40.npy",
+        "local_mix_rr12.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-riem-tta-3axis-4disease-6seed/axis2_mats_cache.npz": {
+      "sha256": "90457be365220acf2b6bfbde7f88450b94518b1f22881268f699d8aa0c95aca5",
+      "members": [
+        "clean_beat_counts.npy",
+        "clean_euclidean.npy",
+        "clean_manifold.npy",
+        "clean_sqi.npy",
+        "gain_beat_counts.npy",
+        "gain_euclidean.npy",
+        "gain_manifold.npy",
+        "gain_sqi.npy",
+        "global_mix_beat_counts.npy",
+        "global_mix_euclidean.npy",
+        "global_mix_manifold.npy",
+        "global_mix_sqi.npy",
+        "local_mix_beat_counts.npy",
+        "local_mix_euclidean.npy",
+        "local_mix_manifold.npy",
+        "local_mix_sqi.npy",
+        "rows.npy",
+        "stress_rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed101/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "6690d0ba5a8092c5eab93efbfcb9001d0a773a9a835f4a5ef9f9132701223309",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed101/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "c5a7e75887ce3916ab2b2940bc7d10391dc8fcd6b60885a79f8432a33d20d76a",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed101__PTB-XL.npz": {
+      "sha256": "e07270533dd504ec54def2ea0adb125ca828f5a421ade88bd3401159082bf86e",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed101/PTB-XL__mt4_concat_riem40_s20.npz": {
+      "sha256": "eefe41278582ad86eae25c6e8cd4c807d862c2ee39177affbef82ec59e02127b",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed101/PTB-XL__mt4_concat_euc40_s20.npz": {
+      "sha256": "cc3321770880ffd62ca4fa73789548411012b15b8e50d85a6cbc29d4b6b64a03",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed101/PTB-XL__gain.npz": {
+      "sha256": "62502e6d7202ce7656d5037b624aebbe17c0412a8d916d5182b1de0089cb16ca",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed101/PTB-XL__mixing.npz": {
+      "sha256": "51d91c132b0edb3a57c3e3037e16b5f03aea83d16cfb9e936748a9f2cd3b1bdb",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed101/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "3a3506ee50357cf086a7d08815bc29a2d87306a71c9306fdb13806e7f329b917",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed101/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "1523f7a8d62883696bc71c4631de7cc4ef7469a3924e7dcae0b7f04152bbbfb4",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed101__Chapman-Ningbo.npz": {
+      "sha256": "ca56c4613ffa131ed7c6b8774f97241224950ec98f1fe5661e2f1421e48249ae",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed101/Chapman-Ningbo__mt4_concat_riem40_s20.npz": {
+      "sha256": "31e5bb492c1d0b7a629235011d94b8ca6a7aeeb7786d5863d290e166a4e7f4af",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed101/Chapman-Ningbo__mt4_concat_euc40_s20.npz": {
+      "sha256": "dbe866994d1eb1bf071dc45e42731357875a05da9c4a202b0499f06f2182490d",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed101/Chapman-Ningbo__gain.npz": {
+      "sha256": "ea4ac632693cba6295ee48d4c1b599eb7edff1c102cea84db77e7058ef786fbb",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed101/Chapman-Ningbo__mixing.npz": {
+      "sha256": "c843b95bf01e1defc3f5e7b87515ae219877e8e9bbf3d94c9c3a51f90cac92ad",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed101/CPSC__fm_ft_mt4.npz": {
+      "sha256": "ec602a1d855c19c343cfc314c10678d731ddb66c43aae373b9e8c4cac272d21f",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed101/CPSC__fm_ft_mt4.npz": {
+      "sha256": "7032572125c65e227753ff76aa9cda8413c89983ef9a7d52a19e3f060683aa1e",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed101__CPSC.npz": {
+      "sha256": "5135ce4e7e167756049d1632a9fbe75e4d5676c6c6d8b5fa6ee5b130fcdd4d53",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed101/CPSC__mt4_concat_riem40_s20.npz": {
+      "sha256": "568033f0a3db7d8f44ed0641cca61d945e53fef222cabcf0463c622b2aa1be3a",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed101/CPSC__mt4_concat_euc40_s20.npz": {
+      "sha256": "f621749ba853c22b5add8471188e780414abe64db246ed837b3afff98f831107",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed101/CPSC__gain.npz": {
+      "sha256": "7092f093996ba31ad60db0c7a1d872dee8c436914d03685f1eb01a9b0a3bd9d9",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed101/CPSC__mixing.npz": {
+      "sha256": "17d09fde562c32bfffc643ef96fa8af9afa4e97266026dae17b63810acdb8848",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed102/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "074d420165e6a4d71a85232009aee1b1a6919efa074621555d676ed0c7d2b5c1",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed102/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "d215b21766adc5314a15c67a2292f00be3c0bdc446cda0bc83e60d069aab7ff6",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed102__PTB-XL.npz": {
+      "sha256": "ae62e3f1d36bdf8e709d736b648501cce3c3940427ebaf82964400357f56df48",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed102/PTB-XL__mt4_concat_riem40_s20.npz": {
+      "sha256": "2677ddccc02a6507b6b2cec187492ebd95572769e96c2adf2284118c49004685",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed102/PTB-XL__mt4_concat_euc40_s20.npz": {
+      "sha256": "53258d6e072f09756d2350e5d78324dc85e8221359310bcc823b86b1b80c1cdc",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed102/PTB-XL__gain.npz": {
+      "sha256": "0e04e839c3defe3cd0a9690a06a50f3b8fdef1afe07054b10bf9b5d00af3bbb7",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed102/PTB-XL__mixing.npz": {
+      "sha256": "e7149c26ea72ec3e874c86a4d9c8c4c8920087ed06136de6763e7d0b55ca8256",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed102/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "d1005395b25e4355376f412e340d3ea81f885f55a1ec0d4586ae39082ea18631",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed102/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "e912db4e21c43dddfb33f85dd1882f7b3dee686436c44329cde2b7ae219f60b2",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed102__Chapman-Ningbo.npz": {
+      "sha256": "7f86dc701790ff5d7894b7b89355b3d5cb1c98c6f848481bfc9314097b3bbd25",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed102/Chapman-Ningbo__mt4_concat_riem40_s20.npz": {
+      "sha256": "5043f7735d41963077c9a9e9f1dd3a6ae8b5dd28ce9e264495ad267522da1208",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed102/Chapman-Ningbo__mt4_concat_euc40_s20.npz": {
+      "sha256": "4be5c5774a3abdc6db9d6081512824adec5dfc9db9b7909dee2cb8411518360f",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed102/Chapman-Ningbo__gain.npz": {
+      "sha256": "22d32d15d457486ce4f9da599bbbd3f85b034b05a33f1a8f01e39f9f422acd51",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed102/Chapman-Ningbo__mixing.npz": {
+      "sha256": "1fce1bee8f7813faf60bd2cd8cb3b3eb2bd484f78f6f0dd45038b3f95ca96cb5",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed102/CPSC__fm_ft_mt4.npz": {
+      "sha256": "a554dd5602120e552651c31b5b011a2aabf29e14362e3c8cc142d18e145a1826",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed102/CPSC__fm_ft_mt4.npz": {
+      "sha256": "e095b9265199f376518e15c537d3e97bbc110c1ad4f17b66bf294374e373081c",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed102__CPSC.npz": {
+      "sha256": "11afa6d0309b910c6ffb479be6edaa05ba516b019471b7242509b7d0693c0077",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed102/CPSC__mt4_concat_riem40_s20.npz": {
+      "sha256": "ed6b1e436efe980b88a656c6ed339a2e4f99a9c24496dd09cab0ba9cd611ffab",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed102/CPSC__mt4_concat_euc40_s20.npz": {
+      "sha256": "6ca71e86b5a8e5a26671e66905e87d534ee51460cae717724c3aa86509964a0e",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed102/CPSC__gain.npz": {
+      "sha256": "6e12d7a868ed3fc5767105f1e4223f7470d28c3e5155f1c97800e1abd30bb021",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed102/CPSC__mixing.npz": {
+      "sha256": "763f84e8c2e1f850ab6319a748184c8a7a02ab01d807ed56731ba3d116400d67",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed103/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "50b81e000b9ef15d3355bb0f7792b3846bdafc1fc40dd1fe2fd12694e196927a",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed103/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "bbf7e005bf0b16dce546a2cc99cc07895458ab1209a2009c3d4a97721e3d2412",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed103__PTB-XL.npz": {
+      "sha256": "c98d17d2fa7b953398d7175f799788273303b206416db22d0d49a5a08bcbfa24",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed103/PTB-XL__mt4_concat_riem40_s20.npz": {
+      "sha256": "23e5bca05f0e73b50d9e31f10bbca7d336f58442cb9db21cd5c45fdf1126239d",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed103/PTB-XL__mt4_concat_euc40_s20.npz": {
+      "sha256": "c9ad5a1bfd22d1c43dc87170333039af6c6205c073b3327f4cae60eb1926baa7",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed103/PTB-XL__gain.npz": {
+      "sha256": "7f68a14b8512aa04086bb134f2a54d2b46da18f0118015ba0ef478bf8f37d844",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed103/PTB-XL__mixing.npz": {
+      "sha256": "c8da7df2924363bb576dba93eaa0c9ccc05687c4edc2f3604e6ab20d81b5a330",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed103/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "ce7c448138d5c61493c04d05827b8c6bb7bb6626eec21ecefab6a6e0c24434a8",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed103/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "507557f13b612f1b4404c707ba0c1f25b6bb71a0e6c56e16557c9eeaaefd4110",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed103__Chapman-Ningbo.npz": {
+      "sha256": "5a98421af308b489faedb8f54ae24abdc42f73e1fa3859a0b1b9920a44dd2437",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed103/Chapman-Ningbo__mt4_concat_riem40_s20.npz": {
+      "sha256": "c45fe0e2ecc65f45b58e030289ffbd39728a2c8134aca8cbbf6260092f531f46",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed103/Chapman-Ningbo__mt4_concat_euc40_s20.npz": {
+      "sha256": "0b4be7f4d4ff0fb56c9e080e4ffbc53448605ea95cde06e66a223d7f94fd345b",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed103/Chapman-Ningbo__gain.npz": {
+      "sha256": "1123e3cd526e59da29ba171004e1b4b2c014eac98ec9a04ca6c14a5ab53726e2",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed103/Chapman-Ningbo__mixing.npz": {
+      "sha256": "92c8e1af176a46aecb057467215df9e75c9e5b0885975d6fcc999afa9594dd5e",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed103/CPSC__fm_ft_mt4.npz": {
+      "sha256": "235834ac55174b8ef581a34f7f7ea64c2ec6085c18620ab2ef6167e249efff81",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed103/CPSC__fm_ft_mt4.npz": {
+      "sha256": "24afc71ae37ed7aece13f34caadd150e728366161fa7a4e06e3ddc477b83fbe8",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed103__CPSC.npz": {
+      "sha256": "e7e17dd3c14c358aab6c9e7b5be19c7823d8b461f5bf934f90b010e8e3073dd4",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed103/CPSC__mt4_concat_riem40_s20.npz": {
+      "sha256": "4e18affc86a4703cf3b887a0dc2bc242dcf965f16232f6c7b24d108217ffd3d9",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed103/CPSC__mt4_concat_euc40_s20.npz": {
+      "sha256": "a01fd55bfffc88da7f35b63a265b1e09eb3dbcde9a274d51de864241657b164c",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed103/CPSC__gain.npz": {
+      "sha256": "b60d3d83c482e1e918304ba0846136a87adc737246540c9783411b0d3b12c1dd",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed103/CPSC__mixing.npz": {
+      "sha256": "421579c20e81e44358ed703318c35ff1dac515e3772b12cbdb84f0a76d83bddb",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed104/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "ffb00dc9c7383159b475c6ebd5bcf6c8f9350e76847a022bf139a18ff9bd600e",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed104/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "5f5976b18d8a9ecdeb902a0399a5b65eb22722c8caf293e49f509a00ccda4805",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed104__PTB-XL.npz": {
+      "sha256": "3c87ed0ac1dcbd71437bbcd90d42f5adc3b150696057b2aad4d278009dfe78c6",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed104/PTB-XL__mt4_concat_riem40_s20.npz": {
+      "sha256": "7003ed896c699ebc1b394319cd21cf9003819bfeb8223938583b91b361c7cd16",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed104/PTB-XL__mt4_concat_euc40_s20.npz": {
+      "sha256": "1bed38215d791fa83cf939a1c4aea5f715917e54df37bab1332a0a2dbcd90837",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed104/PTB-XL__gain.npz": {
+      "sha256": "af827a77290ecbe09375369bc2c7953cd8a885bb4f51a7e00118fb85d7f0727a",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed104/PTB-XL__mixing.npz": {
+      "sha256": "59152f4ecc26e01db5bda56d259dcb68983780b04f68e8babf94024a538fec64",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed104/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "2c3ef9826207fbea8a5829618b9fcfac10380e6ed677c83aec397606470fe582",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed104/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "227751a4064df5597fdb6a8b28bd26a1a307302fd96e4e3d8f0fc9e1ba4db384",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed104__Chapman-Ningbo.npz": {
+      "sha256": "658c78eda6716934b635b32506c7d75f0020502cb77544384d0bdceb1956de63",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed104/Chapman-Ningbo__mt4_concat_riem40_s20.npz": {
+      "sha256": "6014dcd1ac5dd43e31a2407df6c9fbf9c93802a55de1a997d452cd1fc5a646bd",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed104/Chapman-Ningbo__mt4_concat_euc40_s20.npz": {
+      "sha256": "e8ea93e0f350f12802de5c3df0f8c108b0771e2ca08ac9f46e7066d582908bec",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed104/Chapman-Ningbo__gain.npz": {
+      "sha256": "92b67bde5c1d1fae566be31972783d0bc2c0204ed7e9834b0521f16af9697c57",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed104/Chapman-Ningbo__mixing.npz": {
+      "sha256": "2f78f410850987ed2be31786cc8911de0f45b7ca31a096e4c85e4bf76e3595cf",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed104/CPSC__fm_ft_mt4.npz": {
+      "sha256": "966c171164f1727fc6eea0d9b066aab1a8de4d0cdbe315070f360e0047ede8fb",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed104/CPSC__fm_ft_mt4.npz": {
+      "sha256": "08ae232af511672fa572ad6069830f027f71716ede9c41c4db1cd9a10f4dc378",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed104__CPSC.npz": {
+      "sha256": "14955abecb99011b1e4b8e2cc6145e46cd911980d150615d739896f9b7755deb",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed104/CPSC__mt4_concat_riem40_s20.npz": {
+      "sha256": "76ecefeeb694e47feef235f602e3a0f226a8e78b779fc60eea68fcce9ab4b56b",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed104/CPSC__mt4_concat_euc40_s20.npz": {
+      "sha256": "6880c486bd32fbba578697ef4e3c0de01936751f9517a92da2b8b3187d2f854d",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed104/CPSC__gain.npz": {
+      "sha256": "f67688112cd9eaa84e08cc34bd7e21b27950c88f597e61f8a363832136b94c71",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed104/CPSC__mixing.npz": {
+      "sha256": "67dc8208f471b3f850f7af3d99006934e8e07743751ba801a6923e146c8a67b7",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed105/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "d74a9a14cd00da679692d1f67b58eaea07183b8e43b5bf1ea7491cc85a38d2bd",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed105/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "c5cf3e7dd7b69947b248f50530cdc6e96b00ecd4e62cd7e4648339d9f497cf80",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed105__PTB-XL.npz": {
+      "sha256": "50ee0b827a59fa7cd4f0b362e464aa0d36bf8a95983295caab2b6d2bb5569b97",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed105/PTB-XL__mt4_concat_riem40_s20.npz": {
+      "sha256": "e59688a271ab7f8d69ff143b165b9a9540f9f3f9a63d504ccee267481ad58155",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed105/PTB-XL__mt4_concat_euc40_s20.npz": {
+      "sha256": "9894b36aaabb135d178fac43ddd11cca0a21d35282442386e0b9148f213b9b52",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed105/PTB-XL__gain.npz": {
+      "sha256": "6c1500c01d7e8dff115647f569e0daeb83aa13181b1dd95f5f57f950c2fedcbb",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed105/PTB-XL__mixing.npz": {
+      "sha256": "3ef1243bfbae3090044a9a7a4b1092ea3d45550e1cea8c43ff63736c55164933",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed105/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "f73632c0ea0cd946483dcaa631f59c9e3b656b3c357d1a4a1f8f7e1157226397",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed105/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "5e39b70671c439f1b62581f0473e1b745c995c9a3acbf4c051dc63604b13ab39",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed105__Chapman-Ningbo.npz": {
+      "sha256": "5f21e508f2c713bd6467a63bff9787b97f344e3901c43965d8b4c18d00a1ee05",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed105/Chapman-Ningbo__mt4_concat_riem40_s20.npz": {
+      "sha256": "e5eaa1626991c45fe251b9a4e8aefcbc46c3750eaac1bf5a60640bc885119500",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed105/Chapman-Ningbo__mt4_concat_euc40_s20.npz": {
+      "sha256": "ee0dbbf1fab41f04416149ab1a23afc23f0e4143bf3d5c713df6047535df4186",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed105/Chapman-Ningbo__gain.npz": {
+      "sha256": "234e5f820711682c399e87d339b9882f7e6564b363e661927d451495d6e9a354",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed105/Chapman-Ningbo__mixing.npz": {
+      "sha256": "4505e6fcf5394298383d6c34893b2fadf16ec867f2255020afe9d45596b72c38",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed105/CPSC__fm_ft_mt4.npz": {
+      "sha256": "fd0a9b04eaeeffb09d6fc4f1e213033dc369f800836681d7623d3c903de5d6e2",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed105/CPSC__fm_ft_mt4.npz": {
+      "sha256": "d6c5e0a7153bb55c3d161442688a9c1582fd864e8324e533aeae72cab1af003c",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed105__CPSC.npz": {
+      "sha256": "151390b9b46e98eeed21b4987860c2c24901afd1642edce22836e07b212f1ca6",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed105/CPSC__mt4_concat_riem40_s20.npz": {
+      "sha256": "63efc507b57773489643d86295ece14f95f31d28b9af717f818be41a99c9e415",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed105/CPSC__mt4_concat_euc40_s20.npz": {
+      "sha256": "c8de0760cbe35ad6652c805bfe2a7c2e813e669bb89d6b4d6db0e726cd209e50",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed105/CPSC__gain.npz": {
+      "sha256": "4c9a7faf88cc791687514753485d31f72667d559411e4f377933b9e60d60eb1a",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed105/CPSC__mixing.npz": {
+      "sha256": "86227ebc2673a608f1225112a84885e9b6f292cf30889c7b951413a067ebf764",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed106/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "9b9c49c12b8e78a1ab16f9922f822d78e256d0124e61f3c5ca6c10664daf9d8c",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed106/PTB-XL__fm_ft_mt4.npz": {
+      "sha256": "7571d515da727a061aeb38f6b7edc950cc9f70b6e40a8f57cd7464336629c98f",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed106__PTB-XL.npz": {
+      "sha256": "a0d3839a23fab31e8d68d49213d93afd57d9139cec505ca0f663063cf74919a4",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed106/PTB-XL__mt4_concat_riem40_s20.npz": {
+      "sha256": "d6a8812b2a5fa9992af5e147a4a3a285a5c7c82b939fa09cb3927eb42cc04792",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed106/PTB-XL__mt4_concat_euc40_s20.npz": {
+      "sha256": "9eff046541e0781900bf957793be10eefc68eea42a2b853d9ef65e77d8b312b7",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed106/PTB-XL__gain.npz": {
+      "sha256": "ac946664f596ec89a2d04c181f4dd2fb3a108cc97436fa769f630f004c7dd8ff",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed106/PTB-XL__mixing.npz": {
+      "sha256": "f669a3a6fc02a27649cfecf450271048ba9811c2da8cee05a6e20b659a00c9b9",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed106/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "2229987bfff6cd0140c56b581f4ed378152f65a654073dcc35ea4b67e4dbb43d",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed106/Chapman-Ningbo__fm_ft_mt4.npz": {
+      "sha256": "2f7f55947adf0d54f7f3a1f2f69be798a62481bfa78c8cd9f16485dd3692987b",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed106__Chapman-Ningbo.npz": {
+      "sha256": "a571f7f128a1b1629303bef76fd8d43e613639a5c4d8a8aabf035fbaf116f696",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed106/Chapman-Ningbo__mt4_concat_riem40_s20.npz": {
+      "sha256": "19700f00422ec60a27a72651f81ce64ae923b795809f25c2b0fbcfc11a38b73c",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed106/Chapman-Ningbo__mt4_concat_euc40_s20.npz": {
+      "sha256": "bf187ae2c8646c340e9fead797c8876ed45d4253ba045d0044885a5bdd748d42",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed106/Chapman-Ningbo__gain.npz": {
+      "sha256": "bd12dd39854e55948659ef5ef77e1bd42e9177adbef064d48869b5fdba60dc2e",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed106/Chapman-Ningbo__mixing.npz": {
+      "sha256": "2b1289e3ff8b1d636c8eebc0e8ac2a7b25a5930f535c87b83704dd617e4299c8",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/stage1/seed106/CPSC__fm_ft_mt4.npz": {
+      "sha256": "815013b91e348d8a370cfc659989e00a3aa64ea543a6d59e875d1ccd3e27f0dd",
+      "members": [
+        "best_epoch.npy",
+        "h_all.npy",
+        "macro_val_ap.npy",
+        "rows.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/predictions/seed106/CPSC__fm_ft_mt4.npz": {
+      "sha256": "a3b8a0a406e3af601e1f02185b7f16765f401d1cd622f742853723a02333b174",
+      "members": [
+        "best_epoch.npy",
+        "target_prob.npy",
+        "target_rows.npy",
+        "temperature.npy",
+        "val_prob.npy",
+        "val_rows.npy"
+      ]
+    },
+    ".scratch/20261124-multitask-confounder-highpass-stage1-6seed/frozen_bigru/hp_aug_mt4_s1__seed106__CPSC.npz": {
+      "sha256": "da94e50a86934be15754d4ab208c11b8bf4fd22e4ef166ea29b46a0630ccdbe0",
+      "members": [
+        "best_ep.npy",
+        "best_val_ap.npy",
+        "h_all.npy",
+        "tgt_idx.npy",
+        "val_idx.npy",
+        "z_all.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed106/CPSC__mt4_concat_riem40_s20.npz": {
+      "sha256": "12f0410b97eb0755e6c8e028a7619bfe23fcd878386e900eaff55963f9da6e35",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261124-mt4-stage2-riemann-concat-and-mlp-6seed/bigru/seed106/CPSC__mt4_concat_euc40_s20.npz": {
+      "sha256": "68c3fce3a3327456b6193fc29941add6d381f29e86b21198518c9671e7650828",
+      "members": [
+        "best_ep.npy",
+        "temperature.npy",
+        "tgt_idx.npy",
+        "tgt_probs_cal.npy",
+        "val_idx.npy",
+        "val_probs_cal.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed106/CPSC__gain.npz": {
+      "sha256": "81d7028a93d1f24703531cde02fbe7a4772742d7b3eae26e04238787cf7fc2ce",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    },
+    ".scratch/20261125-fm-riem-cal-6seed/perturbed/seed106/CPSC__mixing.npz": {
+      "sha256": "bdb73c0f45ba13733f25d84fe650217c8c852b905723a9987b6b93aed7e45030",
+      "members": [
+        "fm_concat_corr40_lsm.npy",
+        "fm_concat_riem40_s20.npy",
+        "fm_s1_base.npy",
+        "rows.npy"
+      ]
+    }
+  },
+  "perturbations": {
+    "files": [
+      {
+        "seed": 101,
+        "source": "PTB-XL",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 101,
+        "source": "PTB-XL",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 101,
+        "source": "Chapman-Ningbo",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 101,
+        "source": "Chapman-Ningbo",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 101,
+        "source": "CPSC",
+        "condition": "gain",
+        "actual_fm_base": "fm_linear_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 101,
+        "source": "CPSC",
+        "condition": "mixing",
+        "actual_fm_base": "fm_linear_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 102,
+        "source": "PTB-XL",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 102,
+        "source": "PTB-XL",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 102,
+        "source": "Chapman-Ningbo",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 102,
+        "source": "Chapman-Ningbo",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 102,
+        "source": "CPSC",
+        "condition": "gain",
+        "actual_fm_base": "fm_linear_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 102,
+        "source": "CPSC",
+        "condition": "mixing",
+        "actual_fm_base": "fm_linear_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 103,
+        "source": "PTB-XL",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 103,
+        "source": "PTB-XL",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 103,
+        "source": "Chapman-Ningbo",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 103,
+        "source": "Chapman-Ningbo",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 103,
+        "source": "CPSC",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 103,
+        "source": "CPSC",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 104,
+        "source": "PTB-XL",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 104,
+        "source": "PTB-XL",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 104,
+        "source": "Chapman-Ningbo",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 104,
+        "source": "Chapman-Ningbo",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 104,
+        "source": "CPSC",
+        "condition": "gain",
+        "actual_fm_base": "fm_linear_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 104,
+        "source": "CPSC",
+        "condition": "mixing",
+        "actual_fm_base": "fm_linear_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 105,
+        "source": "PTB-XL",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 105,
+        "source": "PTB-XL",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 105,
+        "source": "Chapman-Ningbo",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 105,
+        "source": "Chapman-Ningbo",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 105,
+        "source": "CPSC",
+        "condition": "gain",
+        "actual_fm_base": "fm_linear_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 105,
+        "source": "CPSC",
+        "condition": "mixing",
+        "actual_fm_base": "fm_linear_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 106,
+        "source": "PTB-XL",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 106,
+        "source": "PTB-XL",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 106,
+        "source": "Chapman-Ningbo",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 106,
+        "source": "Chapman-Ningbo",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 106,
+        "source": "CPSC",
+        "condition": "gain",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      },
+      {
+        "seed": 106,
+        "source": "CPSC",
+        "condition": "mixing",
+        "actual_fm_base": "fm_ft_mt4",
+        "stored_scores": [
+          "fm_s1_base",
+          "fm_concat_riem40_s20",
+          "fm_concat_corr40_lsm"
+        ]
+      }
+    ],
+    "actual_base_fold_seed_counts": {
+      "fm_ft_mt4": 14,
+      "fm_linear_mt4": 4
+    },
+    "verdict": "no comparable perturbed BiGRU waveform predictions or complete fm_ft_mt4 perturbation coverage in the authorized caches"
+  },
+  "determinism_two_replays_for_new_pipeline": null,
+  "formal_experiment": null,
+  "confirm_if": [
+    null,
+    null,
+    null
+  ],
+  "falsify_if": null
+}
